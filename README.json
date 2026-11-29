@@ -696,7 +696,7 @@
             "language": "Smalltalk",
             "license": "MIT",
             "last_commit": "2026-11-21T20:09:30Z",
-            "open_issues": 261,
+            "open_issues": 262,
             "owner": "pillar-markup",
             "repo": "pillar",
             "stars": 58,
@@ -1219,15 +1219,17 @@
             "homepage": null,
             "id": 131730485,
             "language": "Smalltalk",
-            "license": null,
-            "last_commit": "2026-11-22T10:44:44Z",
+            "license": "MIT",
+            "last_commit": "2026-11-29T11:01:54Z",
             "open_issues": 2,
             "owner": "pharo-containers",
             "repo": "Containers-Array2D",
             "stars": 4,
             "topics": [
               "collections",
-              "pharo"
+              "data-structures",
+              "pharo",
+              "smalltalk"
             ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
@@ -1244,17 +1246,19 @@
             "id": 226177805,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-22T10:52:58Z",
+            "last_commit": "2026-11-29T11:02:13Z",
             "open_issues": 2,
             "owner": "pharo-containers",
             "repo": "Containers-OrderedSet",
             "stars": 4,
             "topics": [
               "collection",
+              "collections",
               "containers",
               "data-structures",
               "pharo",
-              "set"
+              "set",
+              "smalltalk"
             ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
@@ -1270,14 +1274,17 @@
             "homepage": null,
             "id": 131752122,
             "language": "Smalltalk",
-            "license": null,
-            "last_commit": "2026-10-22T08:59:30Z",
+            "license": "MIT",
+            "last_commit": "2026-11-29T10:52:51Z",
             "open_issues": 0,
             "owner": "pharo-containers",
             "repo": "Containers-Trie",
             "stars": 4,
             "topics": [
-              "pharo"
+              "collections",
+              "data-structures",
+              "pharo",
+              "smalltalk"
             ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
@@ -1285,7 +1292,7 @@
         {
           "node_type": "item",
           "title": "AVL Tree",
-          "description": "pharo-containers/Container-AVL",
+          "description": "pharo-containers/Containers-AVLTree",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1294,12 +1301,17 @@
             "id": 532346526,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-03-10T10:52:25Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-29T14:51:33Z",
+            "open_issues": 1,
             "owner": "pharo-containers",
-            "repo": "Container-AVL",
+            "repo": "Containers-AVLTree",
             "stars": 3,
-            "topics": []
+            "topics": [
+              "collections",
+              "data-structures",
+              "pharo",
+              "smalltalk"
+            ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
         },
@@ -1415,15 +1427,17 @@
             "homepage": null,
             "id": 132657250,
             "language": "Smalltalk",
-            "license": null,
-            "last_commit": "2026-11-22T10:53:46Z",
+            "license": "MIT",
+            "last_commit": "2026-11-29T11:02:28Z",
             "open_issues": 2,
             "owner": "pharo-containers",
             "repo": "Containers-UniqueOrdered",
             "stars": 2,
             "topics": [
               "collections",
-              "pharo"
+              "data-structures",
+              "pharo",
+              "smalltalk"
             ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
@@ -1434,16 +1448,16 @@
           "description": "Not a binary tree but a BTree implementation.",
           "children": [],
           "repo_info": {
-            "archived": false,
-            "description": "BTree implementation imported from SqueakSource",
+            "archived": true,
+            "description": "Archived: see pharo-containers/Containers-BTree",
             "homepage": null,
             "id": 524411340,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2025-03-26T15:37:22Z",
+            "last_commit": "2026-11-29T15:19:48Z",
             "open_issues": 0,
             "owner": "pharo-containers",
-            "repo": "Container-BTree",
+            "repo": "OldBTree",
             "stars": 1,
             "topics": []
           },
@@ -1456,19 +1470,22 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "an hashtable from moose",
+            "description": "Hash tables, sets and bags using chaining for collision resolution, faster for big collections (from Moose)",
             "homepage": null,
             "id": 217129622,
             "language": "Smalltalk",
-            "license": null,
-            "last_commit": "2025-04-16T08:25:55Z",
-            "open_issues": 1,
+            "license": "MIT",
+            "last_commit": "2026-11-29T15:04:09Z",
+            "open_issues": 0,
             "owner": "pharo-containers",
             "repo": "Containers-HashTable",
             "stars": 1,
             "topics": [
+              "collections",
+              "data-structures",
               "datastructure",
-              "pharo"
+              "pharo",
+              "smalltalk"
             ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
@@ -1484,13 +1501,18 @@
             "homepage": null,
             "id": 321083947,
             "language": "Smalltalk",
-            "license": null,
-            "last_commit": "2021-01-01T20:50:34Z",
-            "open_issues": 5,
+            "license": "MIT",
+            "last_commit": "2026-11-29T13:40:58Z",
+            "open_issues": 3,
             "owner": "pharo-containers",
             "repo": "Containers-RunArray",
             "stars": 1,
-            "topics": []
+            "topics": [
+              "collections",
+              "data-structures",
+              "pharo",
+              "smalltalk"
+            ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
         },
@@ -1529,14 +1551,16 @@
             "id": 131752306,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-03-20T17:00:06Z",
+            "last_commit": "2026-11-29T11:02:09Z",
             "open_issues": 2,
             "owner": "pharo-containers",
             "repo": "Containers-KeyedTree",
             "stars": 0,
             "topics": [
               "collections",
-              "pharo"
+              "data-structures",
+              "pharo",
+              "smalltalk"
             ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
@@ -1576,14 +1600,17 @@
             "homepage": null,
             "id": 172331308,
             "language": "Smalltalk",
-            "license": null,
-            "last_commit": "2021-01-01T16:24:43Z",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-29T11:08:48Z",
             "open_issues": 1,
             "owner": "pharo-containers",
             "repo": "Containers-OrderPreservingDictionary",
             "stars": 0,
             "topics": [
-              "pharo"
+              "collections",
+              "data-structures",
+              "pharo",
+              "smalltalk"
             ]
           },
           "first_seen": "2026-08-29T01:38:36.443Z"
@@ -1599,17 +1626,20 @@
             "homepage": null,
             "id": 175685918,
             "language": "Smalltalk",
-            "license": null,
-            "last_commit": "2026-10-22T08:52:44Z",
+            "license": "MIT",
+            "last_commit": "2026-11-29T11:02:26Z",
             "open_issues": 0,
             "owner": "pharo-containers",
             "repo": "Containers-Stack",
             "stars": 0,
             "topics": [
               "collection",
+              "collections",
               "containers",
+              "data-structures",
               "datastructures",
               "pharo",
+              "smalltalk",
               "stack"
             ]
           },
@@ -1660,8 +1690,8 @@
             "id": 522613767,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:18:00Z",
-            "open_issues": 28,
+            "last_commit": "2026-11-29T07:33:41Z",
+            "open_issues": 27,
             "owner": "ApptiveGrid",
             "repo": "Soil",
             "stars": 68,
@@ -2273,7 +2303,7 @@
             "language": "Smalltalk",
             "license": "MIT",
             "last_commit": "2026-11-28T13:52:14Z",
-            "open_issues": 170,
+            "open_issues": 172,
             "owner": "pharo-graphics",
             "repo": "Bloc",
             "stars": 97,
@@ -2818,11 +2848,11 @@
             "id": 100369621,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:32:31Z",
-            "open_issues": 327,
+            "last_commit": "2026-11-29T20:45:24Z",
+            "open_issues": 326,
             "owner": "feenkcom",
             "repo": "gtoolkit",
-            "stars": 1603,
+            "stars": 1604,
             "topics": [
               "glamorous-toolkit",
               "ide",
@@ -3837,7 +3867,7 @@
             "id": 4272333,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-13T19:57:33Z",
+            "last_commit": "2026-11-29T15:24:40Z",
             "open_issues": 27,
             "owner": "svenvc",
             "repo": "zinc",
@@ -4239,7 +4269,7 @@
             "language": "Smalltalk",
             "license": "MIT",
             "last_commit": "2026-11-09T13:54:33Z",
-            "open_issues": 5,
+            "open_issues": 9,
             "owner": "pharo-vcs",
             "repo": "tonel",
             "stars": 34,
@@ -4398,7 +4428,7 @@
             "id": 19938815,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-23T23:49:06Z",
+            "last_commit": "2026-11-29T09:05:23Z",
             "open_issues": 36,
             "owner": "cormas",
             "repo": "cormas",
@@ -5372,7 +5402,7 @@
             "id": 136829833,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-12T13:02:47Z",
+            "last_commit": "2026-11-29T12:01:25Z",
             "open_issues": 54,
             "owner": "exercism",
             "repo": "pharo-smalltalk",
@@ -5403,8 +5433,8 @@
             "id": 55789076,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-28T21:14:48Z",
-            "open_issues": 161,
+            "last_commit": "2026-11-29T02:49:36Z",
+            "open_issues": 170,
             "owner": "pharo-vcs",
             "repo": "iceberg",
             "stars": 141,
@@ -5463,8 +5493,8 @@
             "id": 55789076,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-28T21:14:48Z",
-            "open_issues": 161,
+            "last_commit": "2026-11-29T02:49:36Z",
+            "open_issues": 170,
             "owner": "pharo-vcs",
             "repo": "iceberg",
             "stars": 141,
@@ -5498,7 +5528,7 @@
             "open_issues": 163,
             "owner": "SeasideSt",
             "repo": "Seaside",
-            "stars": 568,
+            "stars": 567,
             "topics": [
               "component",
               "continuation",
@@ -5548,7 +5578,7 @@
             "id": 4272333,
             "language": "Smalltalk",
             "license": "MIT",
-            "last_commit": "2026-11-13T19:57:33Z",
+            "last_commit": "2026-11-29T15:24:40Z",
             "open_issues": 27,
             "owner": "svenvc",
             "repo": "zinc",
@@ -6083,7 +6113,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T23:31:09.410Z",
+    "last_updated": "2026-11-29T23:53:30.397Z",
     "original_repository_info": {
       "archived": false,
       "description": " A collection of awesome Pharo libraries, tools, frameworks and software.",

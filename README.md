@@ -98,7 +98,7 @@ The full list of AI and machine learning libraries, tools, and resources for Pha
 ## Data interexchange format
 
 * [STON](https://github.com/svenvc/ston) ⭐ 148 | 🐛 3 | 🌐 Smalltalk | 📅 2026-07-14 - The Smalltalk Object Notation, similar to JSON but for Smalltalk.
-* [Pillar](https://github.com/pillar-markup/pillar) ⭐ 58 | 🐛 261 | 🌐 Smalltalk | 📅 2026-11-21 - Markup syntax and associated tools to write and generate documentation, books and slides.
+* [Pillar](https://github.com/pillar-markup/pillar) ⭐ 58 | 🐛 262 | 🌐 Smalltalk | 📅 2026-11-21 - Markup syntax and associated tools to write and generate documentation, books and slides.
 * [NeoJSON](https://github.com/svenvc/NeoJSON) ⭐ 48 | 🐛 3 | 🌐 Smalltalk | 📅 2025-09-11 - Framework to handle JSON in Pharo.
 * [CSV](https://github.com/svenvc/NeoCSV) ⭐ 36 | 🐛 8 | 🌐 Smalltalk | 📅 2026-06-11 - NeoCSV is an elegant and efficient standalone Smalltalk framework to read and write CSV converting to or from Smalltalk objects.
 * [Fuel](https://github.com/theseion/Fuel) ⭐ 31 | 🐛 27 | 🌐 Smalltalk | 📅 2026-07-18 - A general-purpose object serialization framework for Squeak and Pharo, developed in Pharo.
@@ -125,28 +125,28 @@ The general idea is to have a place to be able to find datastructures.
 
 * [DataFrame](https://github.com/PolyMathOrg/DataFrame) ⭐ 79 | 🐛 38 | 🌐 Smalltalk | 📅 2025-02-19 - Tabular data structures for data analysis.
 * [Iterators](https://github.com/juliendelplanque/Iterators) ⭐ 9 | 🐛 6 | 🌐 Smalltalk | 📅 2020-05-03 - Implementation of the iterator design pattern.
-* [Array2D](https://github.com/pharo-containers/Containers-Array2D) ⭐ 4 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-22 - A grid like structure.
-* [OrderedSet](https://github.com/olekscode/Containers-OrderedSet) ⭐ 4 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-22 - A Set where an order of elements matters or an OrderedCollection with no duplicates. Supports the complete API of Set and OrderedCollection. Another version or the same is available at <https://github.com/pharo-containers/Containers-OrderedSet> ⭐ 4 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-22
-* [Trie](https://github.com/pharo-containers/Containers-Trie) ⭐ 4 | 🐛 0 | 🌐 Smalltalk | 📅 2026-10-22 - a structure for retrieval information.
-* [AVL Tree ](https://github.com/pharo-containers/AVL) ⭐ 3 | 🐛 0 | 🌐 Smalltalk | 📅 2026-03-10
+* [Array2D](https://github.com/pharo-containers/Containers-Array2D) ⭐ 4 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-29 - A grid like structure.
+* [OrderedSet](https://github.com/olekscode/Containers-OrderedSet) ⭐ 4 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-29 - A Set where an order of elements matters or an OrderedCollection with no duplicates. Supports the complete API of Set and OrderedCollection. Another version or the same is available at <https://github.com/pharo-containers/Containers-OrderedSet> ⭐ 4 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-29
+* [Trie](https://github.com/pharo-containers/Containers-Trie) ⭐ 4 | 🐛 0 | 🌐 Smalltalk | 📅 2026-11-29 - a structure for retrieval information.
+* [AVL Tree ](https://github.com/pharo-containers/AVL) ⭐ 3 | 🐛 1 | 🌐 Smalltalk | 📅 2026-11-29
 * [Grid](https://github.com/Ducasse/Containers-Grid) ⭐ 3 | 🐛 0 | 🌐 Smalltalk | 📅 2022-09-29 - A grid implementation.
 * [Dictionary with lookup](https://github.com/Ducasse/Containers-PropertyEnvironment) ⭐ 2 | 🐛 0 | 🌐 Smalltalk | 📅 2024-07-21 - A dictionary with lookup.
 * [PropertyEnvironment](https://github.com/Ducasse/Containers-PropertyEnvironment) ⭐ 2 | 🐛 0 | 🌐 Smalltalk | 📅 2024-07-21 - A dictionary of properties with a lookup in ancestors (also called environment in other languages).
 * [QuadTrees](https://github.com/Ducasse/QuadTree/) ⭐ 2 | 🐛 0 | 🌐 Smalltalk | 📅 2022-12-21.
-* [UniqueOrdered ](https://github.com//pharo-containers/Containers-UniqueOrdered) ⭐ 2 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-22 - Some collections to have unique ordered elements.
-* [BTree](https://github.com/pharo-containers/BTree) ⭐ 1 | 🐛 0 | 🌐 Smalltalk | 📅 2025-03-26 - Not a binary tree but a BTree implementation.
-* [Hastable](https://github.com/pharo-containers/Containers-HashTable) ⭐ 1 | 🐛 1 | 🌐 Smalltalk | 📅 2025-04-16.
-* [RunArray](https://github.com/pharo-containers/Containers-RunArray) ⭐ 1 | 🐛 5 | 🌐 Smalltalk | 📅 2021-01-01.
+* [UniqueOrdered ](https://github.com//pharo-containers/Containers-UniqueOrdered) ⭐ 2 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-29 - Some collections to have unique ordered elements.
+* [BTree](https://github.com/pharo-containers/BTree) ⚠️ Archived - Not a binary tree but a BTree implementation.
+* [Hastable](https://github.com/pharo-containers/Containers-HashTable) ⭐ 1 | 🐛 0 | 🌐 Smalltalk | 📅 2026-11-29.
+* [RunArray](https://github.com/pharo-containers/Containers-RunArray) ⭐ 1 | 🐛 3 | 🌐 Smalltalk | 📅 2026-11-29.
 * [SkipList](https://github.com/Ducasse/Containers-SkipList) ⭐ 1 | 🐛 0 | 🌐 Smalltalk | 📅 2019-06-01.
-* [KeyedTree](https://github.com/pharo-containers/Containers-KeyedTree) ⭐ 0 | 🐛 2 | 🌐 Smalltalk | 📅 2026-03-20.
+* [KeyedTree](https://github.com/pharo-containers/Containers-KeyedTree) ⭐ 0 | 🐛 2 | 🌐 Smalltalk | 📅 2026-11-29.
 * [Multimap](https://github.com/Ducasse/Containers-OrderedMultiMap) ⭐ 0 | 🐛 3 | 🌐 Smalltalk | 📅 2022-09-03 - A multi map implementation.
-* [OrderPreservingDictionary](https://github.com/Ducasse/Containers-OrderPreservingDictionary) ⭐ 0 | 🐛 1 | 🌐 Smalltalk | 📅 2021-01-01 - Order preserving dictionary.
-* [Stack](https://github.com/pharo-containers/Containers-Stack) ⭐ 0 | 🐛 0 | 🌐 Smalltalk | 📅 2026-10-22 - A stack implementation.
+* [OrderPreservingDictionary](https://github.com/Ducasse/Containers-OrderPreservingDictionary) ⭐ 0 | 🐛 1 | 🌐 Smalltalk | 📅 2026-11-29 - Order preserving dictionary.
+* [Stack](https://github.com/pharo-containers/Containers-Stack) ⭐ 0 | 🐛 0 | 🌐 Smalltalk | 📅 2026-11-29 - A stack implementation.
 
 ## Databases
 
 * [P3](https://github.com/svenvc/P3) ⭐ 81 | 🐛 7 | 🌐 Smalltalk | 📅 2026-10-27 - PostgresV3 protocol client for Pharo, standalone and integrated with Glorp.
-* [Soil](https://github.com/ApptiveGrid/Soil) ⭐ 68 | 🐛 28 | 🌐 Smalltalk | 📅 2026-11-28 - Object oriented database library. Persistency to disk with transactions and search indexes.
+* [Soil](https://github.com/ApptiveGrid/Soil) ⭐ 68 | 🐛 27 | 🌐 Smalltalk | 📅 2026-11-29 - Object oriented database library. Persistency to disk with transactions and search indexes.
 * [ReStore](https://github.com/rko281/ReStoreForPharo) ⭐ 36 | 🐛 8 | 🌐 Smalltalk | 📅 2026-11-25 - Relational database persistence for Pharo objects (based on SQLite, PostgreSQL or MySQL).
 * [Voyage](https://github.com/pharo-nosql/voyage) ⭐ 36 | 🐛 7 | 🌐 Smalltalk | 📅 2025-10-10 - An object persistence abstraction layer for Pharo.
 * [Glorp](https://github.com/pharo-rdbms/glorp) ⭐ 29 | 🐛 47 | 🌐 Smalltalk | 📅 2025-07-10 - Multi-database cross-platform object-relational persistence for Pharo and many other Smalltalks.
@@ -184,7 +184,7 @@ The general idea is to have a place to be able to find datastructures.
 
 ## Graphics
 
-* [Bloc](https://github.com/pharo-graphics/Bloc) ⭐ 97 | 🐛 170 | 🌐 Smalltalk | 📅 2026-11-28 - Next generation low-level UI infratructure and framework for Pharo.
+* [Bloc](https://github.com/pharo-graphics/Bloc) ⭐ 97 | 🐛 172 | 🌐 Smalltalk | 📅 2026-11-28 - Next generation low-level UI infratructure and framework for Pharo.
 * [Pyramid](https://github.com/OpenSmock/Pyramid) ⭐ 46 | 🐛 23 | 🌐 Smalltalk | 📅 2026-11-10 - Pyramid is a Graphical User-Interface (GUI) builder and editor for Bloc and Toplo.
 * [Sparta](https://github.com/syrel/Sparta) ⭐ 34 | 🐛 3 | 🌐 Smalltalk | 📅 2026-11-18 - Sparta is an almost stateless vector graphics API for Pharo that provides bindings to the Moz2D rendering backend.
 * [Toplo](https://github.com/pharo-graphics/Toplo) ⭐ 33 | 🐛 29 | 🌐 Smalltalk | 📅 2026-11-27 - A widget framework on top of Bloc.
@@ -207,7 +207,7 @@ The general idea is to have a place to be able to find datastructures.
 
 ## IDE
 
-* [Glamorous Toolkit](https://github.com/feenkcom/gtoolkit) ⭐ 1,603 | 🐛 327 | 🌐 Smalltalk | 📅 2026-11-28 - Moldable IDE for Pharo.
+* [Glamorous Toolkit](https://github.com/feenkcom/gtoolkit) ⭐ 1,604 | 🐛 326 | 🌐 Smalltalk | 📅 2026-11-29 - Moldable IDE for Pharo.
 * [Webside](https://github.com/guillermoamaral/Webside) ⭐ 61 | 🐛 30 | 🌐 JavaScript | 📅 2026-02-14 - Web based IDE for Pharo and other Smalltalk systems.
 * [Smalltalk Vim Mode](https://github.com/unchartedworks/SmalltalkVimMode) ⭐ 46 | 🐛 4 | 🌐 Smalltalk | 📅 2021-12-18 - Vim Mode for Playground, System Browser, Debugger in Pharo.
 * [TelePharo](https://github.com/pharo-ide/TelePharo) ⭐ 45 | 🐛 5 | 🌐 Smalltalk | 📅 2026-08-13 - Tools to manage and develop remote Pharo images.
@@ -273,7 +273,7 @@ The general idea is to have a place to be able to find datastructures.
 
 ## Network protocols
 
-* [WebSocket with Zinc](https://github.com/svenvc/zinc) ⭐ 107 | 🐛 27 | 🌐 Smalltalk | 📅 2026-11-13 - The WebSocket feature of the Zinc HTTP Components framework.
+* [WebSocket with Zinc](https://github.com/svenvc/zinc) ⭐ 107 | 🐛 27 | 🌐 Smalltalk | 📅 2026-11-29 - The WebSocket feature of the Zinc HTTP Components framework.
 * [Stargate](https://github.com/ba-st/Stargate) ⭐ 35 | 🐛 2 | 🌐 Smalltalk | 📅 2026-10-27 - A library supporting the creation of HTTP based RESTful APIs.
 * [JRPC](https://github.com/juliendelplanque/JRPC) ⭐ 13 | 🐛 5 | 🌐 Smalltalk | 📅 2026-01-17 - Yet another [JSON-RPC 2.0](https://www.jsonrpc.org/specification) implementation for Pharo Smalltalk.
 * [Zodiac](https://github.com/svenvc/zodiac) ⭐ 10 | 🐛 3 | 🌐 Smalltalk | 📅 2025-10-27 (built-in) - Zodiac is an open-source Smalltalk framework implementing TLS/SSL secure as well as regular socket streams.
@@ -294,7 +294,7 @@ The general idea is to have a place to be able to find datastructures.
 * [SmalltalkCI](https://github.com/hpi-swa/smalltalkCI) ⭐ 107 | 🐛 82 | 🌐 Smalltalk | 📅 2026-08-31 - Framework for testing Smalltalk projects on Linux, macOS, and Windows and on Travis CI, AppVeyor, and GitLab CI/CD.
 * [Metacello](https://github.com/Metacello/metacello) ⭐ 93 | 🐛 129 | 🌐 Smalltalk | 📅 2022-06-03 - A package management system for Pharo.
 * [Cruiser](https://github.com/VincentBlondeau/Cruiser) ⭐ 45 | 🐛 7 | 🌐 Smalltalk | 📅 2020-01-20 - Application packager for Pharo.
-* [Tonel](https://github.com/pharo-vcs/tonel) ⭐ 34 | 🐛 5 | 🌐 Smalltalk | 📅 2026-11-09 - A file-per-class export format of Pharo source code allowing one to version code with git, svn, fosil, etc.
+* [Tonel](https://github.com/pharo-vcs/tonel) ⭐ 34 | 🐛 9 | 🌐 Smalltalk | 📅 2026-11-09 - A file-per-class export format of Pharo source code allowing one to version code with git, svn, fosil, etc.
 * [pharo-server-tools](https://github.com/svenvc/pharo-server-tools) ⭐ 28 | 🐛 1 | 🌐 Shell | 📅 2023-07-05 - Tools to deploy and manage headless Pharo servers from the command line.
 * [Chrysal](https://github.com/Ducasse/Chrysal) ⭐ 7 | 🐛 1 | 🌐 Smalltalk | 📅 2026-03-25 - How to manage application configuration.
 * [DeploymentUtility](https://github.com/jecisc/DeploymentUtility) ⭐ 2 | 🐛 0 | 🌐 Smalltalk | 📅 2022-06-01 - A project providing a facade to help to deploy pharo projects.
@@ -303,7 +303,7 @@ The general idea is to have a place to be able to find datastructures.
 
 * [Polymath](https://github.com/PolyMathOrg/PolyMath) ⭐ 177 | 🐛 58 | 🌐 Smalltalk | 📅 2026-05-29 - Set of mathematical tools for Pharo. Similar to numpy in Python.
 * [Kendrick](https://github.com/UMMISCO/kendrick) ⭐ 54 | 🐛 76 | 🌐 Smalltalk | 📅 2026-03-19 - Domain-Specific Modeling for Epidemiology.
-* [CORMAS](https://github.com/cormas/cormas) ⭐ 34 | 🐛 36 | 🌐 Smalltalk | 📅 2026-11-23 - CORMAS (Common-pool Resource and Multi-Agent Simulation) is a agent based model library in Smalltalk.
+* [CORMAS](https://github.com/cormas/cormas) ⭐ 34 | 🐛 36 | 🌐 Smalltalk | 📅 2026-11-29 - CORMAS (Common-pool Resource and Multi-Agent Simulation) is a agent based model library in Smalltalk.
 * [Mathemagics](https://github.com/grpistoia/Mathemagics) ⭐ 28 | 🐛 0 | 🌐 Smalltalk | 📅 2024-02-28 - Symbolic algebra package that handles mathematical expressions using simplification, derivatives, functions, variables, etc. Calculator included. Parser supports infix notation.
 * [BioSmalltalk](https://github.com/hernanmd/BioSmalltalk) ⭐ 21 | 🐛 2 | 🌐 Smalltalk | 📅 2026-09-05 - Bioinformatics Library for Pharo Smalltalk.
 * [MatplotLibBridge](https://github.com/juliendelplanque/MatplotLibBridge) ⭐ 19 | 🐛 3 | 🌐 Smalltalk | 📅 2019-05-20 - A bridge to Python's Matplotlib.
@@ -356,11 +356,11 @@ The general idea is to have a place to be able to find datastructures.
 
 ## Tutorials
 
-* [Exercism Pharo Smalltalk](https://github.com/exercism/pharo-smalltalk) ⭐ 37 | 🐛 54 | 🌐 Smalltalk | 📅 2026-11-12 - Solve problems with TDD at [Exercism.io](https://exercism.io/) and receive mentor feedback.
+* [Exercism Pharo Smalltalk](https://github.com/exercism/pharo-smalltalk) ⭐ 37 | 🐛 54 | 🌐 Smalltalk | 📅 2026-11-29 - Solve problems with TDD at [Exercism.io](https://exercism.io/) and receive mentor feedback.
 
 ## VCS
 
-* [Iceberg](https://github.com/pharo-vcs/iceberg) ⭐ 141 | 🐛 161 | 🌐 Smalltalk | 📅 2026-11-28 - Set of tools to handle git repositories from a Pharo image.
+* [Iceberg](https://github.com/pharo-vcs/iceberg) ⭐ 141 | 🐛 170 | 🌐 Smalltalk | 📅 2026-11-29 - Set of tools to handle git repositories from a Pharo image.
 
 ## Videos
 
@@ -372,13 +372,13 @@ The general idea is to have a place to be able to find datastructures.
 
 ## Virtual Machine
 
-* [Polyphemus](https://github.com/pharo-vcs/iceberg) ⭐ 141 | 🐛 161 | 🌐 Smalltalk | 📅 2026-11-28 - Framework allowing to analyse/query/modify Pharo images without executing them.
+* [Polyphemus](https://github.com/pharo-vcs/iceberg) ⭐ 141 | 🐛 170 | 🌐 Smalltalk | 📅 2026-11-29 - Framework allowing to analyse/query/modify Pharo images without executing them.
 
 ## Web
 
-* [Seaside](https://github.com/SeasideSt/Seaside) ⭐ 568 | 🐛 163 | 🌐 Smalltalk | 📅 2026-08-08 - Framework to develop sophisticate web applications in Smalltalk.
+* [Seaside](https://github.com/SeasideSt/Seaside) ⭐ 567 | 🐛 163 | 🌐 Smalltalk | 📅 2026-08-08 - Framework to develop sophisticate web applications in Smalltalk.
 * [PharoJS](https://github.com/PharoJS/PharoJS) ⭐ 129 | 🐛 39 | 🌐 JavaScript | 📅 2026-08-27 - Develop in Pharo, Run on Javascript.
-* [Zinc](https://github.com/svenvc/zinc) ⭐ 107 | 🐛 27 | 🌐 Smalltalk | 📅 2026-11-13 - HTTP components to deal with HTTP networking in Smalltalk.
+* [Zinc](https://github.com/svenvc/zinc) ⭐ 107 | 🐛 27 | 🌐 Smalltalk | 📅 2026-11-29 - HTTP components to deal with HTTP networking in Smalltalk.
 * [Teapot](https://github.com/zeroflag/Teapot) ⭐ 104 | 🐛 5 | 🌐 Smalltalk | 📅 2026-05-08 - Micro web framework for Pharo Smalltalk.
 * [CodeParadise](https://github.com/ErikOnBike/CodeParadise) ⭐ 99 | 🐛 0 | 🌐 Smalltalk | 📅 2026-10-16 - Run Pharo code inside a tiny SqueakJS VM and manipulate the Dom via WebComponents and MVP
 * [Willow](https://github.com/ba-st/Willow) ⭐ 51 | 🐛 4 | 🌐 Smalltalk | 📅 2026-02-11 - Web Interaction Library that eases the burden of creating AJAX-based web applications.
@@ -405,4 +405,4 @@ The general idea is to have a place to be able to find datastructures.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
